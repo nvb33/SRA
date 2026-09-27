@@ -555,6 +555,14 @@ figcaption {
   text-align:center;
 }
 
+.conference-list {
+  margin-bottom:50px;
+}
+
+.conference-list li {
+  margin-bottom: 20px;
+}
+
 /* Tables */
 
 table {
